@@ -58,7 +58,7 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 La clase Math proporciona un conjunto de métodos estáticos para realizar operaciones matemáticas comunes, como funciones trigonométricas, logaritmos, exponenciales, redondeo, operaciones de potenciación, raíces cuadradas, entre otras.
 ### Métodos de la clase Math de Scala utilizados :
 
-*** Math.pow(base, exponente): **Utilizado en ec1, ec2, ec3, ec5 para calcular potencias.
+* Math.pow(base, exponente): Utilizado en ec1, ec2, ec3, ec5 para calcular potencias.
 * Math.E: Utilizado en ec5 para representar el número de Euler (e).
 * Math.sqrt(valor): Utilizado en ec6 para calcular la raíz cuadrada.
 * Math.pow(base, exponente), Math.pow(x, 2): Usado en ec7 para calcular potencias de x.

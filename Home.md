@@ -16,7 +16,10 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
     val valX = (a + b) / 2.0
     val aprox = (b - a) / 6.0 * (f(a) + 4.0 * f(valX) + f(b))
     aprox
-}```
+}
+
+```markdown
+
 
 
 ## Puntos clave:

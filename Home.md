@@ -17,11 +17,11 @@
     `aprox`
   `}`
 
-## En este código:
-### f es una función que se pasa como argumento y representa la función que se integrará.
-### a y b son los límites de integración.
-### valX calcula el punto medio del intervalo.
-### aprox es la aproximación de la integral utilizando la fórmula de Simpson 1/3.
+* En este código:
+* f es una función que se pasa como argumento y representa la función que se integrará.
+* a y b son los límites de integración.
+* valX calcula el punto medio del intervalo.
+* aprox es la aproximación de la integral utilizando la fórmula de Simpson 1/3.
 
 ## Dentro de la función `integracion`:
 1. Primero, calcula el valor medio `valX` de `a` y `b`.

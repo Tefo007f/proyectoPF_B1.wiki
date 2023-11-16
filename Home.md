@@ -36,10 +36,10 @@ def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(
     def ec6(x: Double): Double = { 1 / Math.sqrt(x - 1)}
     def ec7(x: Double): Double = {1 /(1+Math.pow(x, 2)) }
     
-## Uso de las funciones por cada integral propuesta 
 
 
-  val aprox1 = integracion(ec1, 3, 5)
+ ## Se definen Las funciones con las ecuaciones del las formulas propuestas
+    val aprox1 = integracion(ec1, 3, 5)
   println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +
     s"y su margen de error es ${margenError(7.33, aprox1)}")
 

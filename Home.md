@@ -39,7 +39,7 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 * valorObtenido. 
 ### Su objetivo es calcular el margen de error entre dos valores.
 
-**## Ecuaciones a operar.**
+## Ecuaciones a operar.
 
 ```scala
     def ec1(x: Double): Double = { -Math.pow(x, 2) + 8 * x - 12 }

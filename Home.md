@@ -38,3 +38,29 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 * valorEsperado
 * valorObtenido. 
 ### Su objetivo es calcular el margen de error entre dos valores.
+
+## Ecuaciones a operar.
+### Cada una de estas funciones toma un argumento x de tipo Double y realiza operaciones matemáticas en él para devolver un valor de tipo Double. ¡Por supuesto! Vamos a revisar cada función detalladamente:
+
+**`def ec1(x: Double): Double = { -Math.pow(x, 2) + 8 * x - 12 }`**
+La función `ec1` toma un número `x` y calcula `-x^2 + 8x - 12`, utilizando la potencia (`Math.pow`) para elevar `x` al cuadrado y luego realiza operaciones de multiplicación y resta.
+
+**`def ec2(x: Double): Double = { 3 * Math.pow(x, 2) }`**
+`ec2` calcula `3x^2`, utilizando la potencia para elevar `x` al cuadrado y multiplicándolo por 3.
+
+**`def ec3(x: Double): Double = { x + 2 * Math.pow(x, 2) - Math.pow(x, 3) + 5 * Math.pow(x, 4) }`**
+    - Esta función `ec3` realiza múltiples operaciones matemáticas en `x`: suma `x`, suma `2x^2`, resta `x^3` y suma `5x^4`.
+
+**`def ec4(x: Double): Double = { ((2*x)+1)/((x*x)+x)}`**
+    - `ec4` calcula `(2x + 1) / (x^2 + x)` realizando operaciones de multiplicación y suma en el numerador y denominador.
+
+**`def ec5(x: Double): Double = { Math.pow(Math.E, x)}`**
+    - La función `ec5` calcula `e^x`, usando la función exponencial con base `e` y elevando `x` a esa potencia.
+
+**`def ec6(x: Double): Double = { 1 / Math.sqrt(x - 1)}`**
+    - `ec6` calcula `1 / sqrt(x - 1)`, utilizando la función raíz cuadrada (`Math.sqrt`). Es importante considerar que esta función puede generar un error si `x` es menor o igual a 1 debido a la raíz cuadrada de un número negativo.
+
+**`def ec7(x: Double): Double = {1 /(1+Math.pow(x, 2)) }`**
+    - `ec7` calcula `1 / (1 + x^2)`, realizando la suma en el denominador y luego dividiendo 1 por el resultado.
+
+Estas funciones toman un número `x` de tipo `Double` como entrada y realizan cálculos matemáticos diferentes para devolver un valor de tipo `Double` como resultado.

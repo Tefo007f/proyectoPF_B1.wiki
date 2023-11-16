@@ -9,6 +9,7 @@
 
 <img width="323" alt="image" src="https://github.com/Tefo007f/proyectoPF_B1/assets/151063470/4234ea9e-0f90-4630-8ad4-9a4113265042">
 
+# Función integración
 
 `def integracion(f: Double => Double, a: Double, b: Double): Double = {`
     `val valX = (a + b) / 2.0`
@@ -21,6 +22,14 @@
 ### a y b son los límites de integración.
 ### valX calcula el punto medio del intervalo.
 ### aprox es la aproximación de la integral utilizando la fórmula de Simpson 1/3.
+
+## Dentro de la función `integracion`:
+1. Primero, calcula el valor medio `valX` de `a` y `b`.
+2. Luego, aplica la regla de Simpson para aproximar la integral de `f` desde `a` hasta `b`. La regla de Simpson es una técnica de integración numérica que estima la integral de una función como el área bajo una serie de parábolas.
+
+
+
+
 
 ##Margen de error
 

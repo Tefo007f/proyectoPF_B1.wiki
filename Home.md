@@ -6,6 +6,9 @@
 ### Aplicar los conocimientos sobre funciones de orden superior.
 ### Enviar una función como parámetro.
 ## Descripción: Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método estable lo siguiente:
+El método de Simpson 1/3 es una técnica de integración numérica que se utiliza para estimar el valor de una integral definida. Es una forma de aproximación que utiliza polinomios de segundo grado (parábolas) para conectar puntos equidistantes en una función y calcular el área bajo la curva.
+
+La idea básica del método de Simpson 1/3 implica dividir el intervalo de integración en segmentos pequeños y aplicar una fórmula que utiliza tanto los extremos de cada segmento como su punto medio para calcular el área. Estos puntos se conectan mediante parábolas, y la integral se aproxima sumando el área de todas estas parábolas.
 
 <img width="323" alt="image" src="https://github.com/Tefo007f/proyectoPF_B1/assets/151063470/4234ea9e-0f90-4630-8ad4-9a4113265042">
 

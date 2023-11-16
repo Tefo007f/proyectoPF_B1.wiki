@@ -21,13 +21,13 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 ```
 
 
-## Puntos clave:
+**## Puntos clave:**
 * f es una función que se pasa como argumento y representa la función que se integrará.
 * a y b son los límites de integración.
 * valX calcula el punto medio del intervalo.
 * aprox es la aproximación de la integral utilizando la fórmula de Simpson 1/3.
 
-## Margen de Error
+**## Margen de Error**
 ```scala
   def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 
@@ -39,8 +39,8 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 * valorObtenido. 
 ### Su objetivo es calcular el margen de error entre dos valores.
 
-## Ecuaciones a operar.
-### Cada una de estas funciones toma un argumento x de tipo Double y realiza operaciones matemáticas en él para devolver un valor de tipo Double. ¡Por supuesto! Vamos a revisar cada función detalladamente:
+**## Ecuaciones a operar.**
+### Cada una de estas funciones toma un argumento x de tipo Double y realiza operaciones matemáticas en él:
 
 1. **`def ec1(x: Double): Double = { -Math.pow(x, 2) + 8 * x - 12 }`**
 La función `ec1` toma un número `x` y calcula `-x^2 + 8x - 12`, utilizando la potencia (`Math.pow`) para elevar `x` al cuadrado y luego realiza

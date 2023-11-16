@@ -79,7 +79,7 @@ Estas funciones toman un número `x` de tipo `Double` como entrada y realizan c�
 
 
 ## Ejecución y presentación de las aproximaciones 
-El siguiente bloque de código  demuestra el cálculo de aproximaciones numéricas de integrales definidas para las diversas funciones matemáticas, seguido por la presentación en la consola de los resultados obtenidos y sus correspondientes márgenes de error.
+El siguiente bloque de código  demuestra el cálculo de aproximaciones numéricas en base a las diversas funciones matemáticas creadas anteriormente, seguido por la presentación en la consola de los resultados obtenidos y sus correspondientes márgenes de error.
 
 ```scala
 // Ejemplo de uso para la función de aproximación de 3 & 5
@@ -112,3 +112,14 @@ El siguiente bloque de código  demuestra el cálculo de aproximaciones numéric
     s"Margen de error es ${margenError(0.785398, aprox7)}")
 
 ```
+
+Para cada función ec1, ec2, ..., ec7, se está realizando lo siguiente:
+
+* Se calcula la aproximación numérica de la integral definida de la función en un rango dado utilizando la función integracion. Se imprime en la consola el resultado de la aproximación de la integral y su margen de error utilizando la función margenError. Por ejemplo, para ec1: `val aprox1 = integracion(ec1, 3, 5)`
+* `println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +`
+*   `s"y su margen de error es ${margenError(7.33, aprox1)}")`
+
+* aprox1 calcula la aproximación numérica de la integral definida de ec1 en el intervalo de 3 a 5. 
+* Luego, se imprime el resultado de la aproximación de la integral junto con el margen de error entre el valor esperado (7.33) y el valor obtenido (aprox1).
+* Esto se repite para cada una de las funciones ec2, ec3, ..., ec7, donde se calcula la aproximación de la integral definida en diferentes rangos y se imprime en la consola el resultado junto con su margen de error.
+

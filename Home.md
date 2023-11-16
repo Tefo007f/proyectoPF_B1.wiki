@@ -113,7 +113,7 @@ El siguiente bloque de código  demuestra el cálculo de aproximaciones numéric
 
 ```
 
-Para cada función ec1, ec2, ..., ec7, se está realizando lo siguiente:
+## Para cada función ec1, ec2, ..., ec7, se está realizando lo siguiente:
 
 * Se calcula la aproximación numérica de la integral definida de la función en un rango dado utilizando la función integracion. Se imprime en la consola el resultado de la aproximación de la integral y su margen de error utilizando la función margenError. Por ejemplo, para ec1: `val aprox1 = integracion(ec1, 3, 5)`
 `println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +`  `s"y su margen de error es ${margenError(7.33, aprox1)}")`
@@ -121,4 +121,7 @@ Para cada función ec1, ec2, ..., ec7, se está realizando lo siguiente:
 * aprox1 calcula la aproximación numérica de la integral definida de ec1 en el intervalo de 3 a 5. 
 * Luego, se imprime el resultado de la aproximación de la integral junto con el margen de error entre el valor esperado (7.33) y el valor obtenido (aprox1).
 * Esto se repite para cada una de las funciones ec2, ec3, ..., ec7, donde se calcula la aproximación de la integral definida en diferentes rangos y se imprime en la consola el resultado junto con su margen de error.
+
+### Resultados:
+<img width="740" alt="image" src="https://github.com/Tefo007f/proyectoPF_B1/assets/151063470/514e2034-0750-4a77-a0e7-0159de1d9773">
 

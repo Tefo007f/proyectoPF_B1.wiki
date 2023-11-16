@@ -9,6 +9,7 @@
 Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método estable lo siguiente:
 <img width="323" alt="image" src="https://github.com/Tefo007f/proyectoPF_B1/assets/151063470/4234ea9e-0f90-4630-8ad4-9a4113265042">
 
+
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
     val valX = (a + b) / 2.0
     val aprox = (b - a) / 6.0 * (f(a) + 4.0 * f(valX) + f(b))

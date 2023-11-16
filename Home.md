@@ -40,8 +40,8 @@ def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(
 
  ## Se definen Las funciones con las ecuaciones del las formulas propuestas
     val aprox1 = integracion(ec1, 3, 5)
-  println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +
-    s"y su margen de error es ${margenError(7.33, aprox1)}")
+println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +
+s"y su margen de error es ${margenError(7.33, aprox1)}")
 
    val aprox2 = integracion(ec2, 0, 2)
   println(s"El resultado de la integración es: ${integracion(ec2, 3, 5)} " +

@@ -11,11 +11,13 @@
 
 # Función integración
 
+```scala
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
     val valX = (a + b) / 2.0
     val aprox = (b - a) / 6.0 * (f(a) + 4.0 * f(valX) + f(b))
     aprox
-  }
+}
+
 
 ## Puntos clave:
 * f es una función que se pasa como argumento y representa la función que se integrará.

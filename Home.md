@@ -9,12 +9,11 @@
 Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método estable lo siguiente:
 <img width="323" alt="image" src="https://github.com/Tefo007f/proyectoPF_B1/assets/151063470/4234ea9e-0f90-4630-8ad4-9a4113265042">
 
-
-def integracion(f: Double => Double, a: Double, b: Double): Double = {
-    val valX = (a + b) / 2.0
-    val aprox = (b - a) / 6.0 * (f(a) + 4.0 * f(valX) + f(b))
-    aprox
-  }
+`def integracion(f: Double => Double, a: Double, b: Double): Double = {`
+    `val valX = (a + b) / 2.0`
+    `val aprox = (b - a) / 6.0 * (f(a) + 4.0 * f(valX) + f(b))`
+    `aprox`
+  `}`
 
 ## En este código:
 ### f es una función que se pasa como argumento y representa la función que se integrará.
@@ -39,33 +38,33 @@ def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(
 
 
  ## Se definen Las funciones con las ecuaciones del las formulas propuestas
-    val aprox1 = integracion(ec1, 3, 5)
-println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +
-s"y su margen de error es ${margenError(7.33, aprox1)}")
+  `  val aprox1 = integracion(ec1, 3, 5)`
+`println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +`
+`s"y su margen de error es ${margenError(7.33, aprox1)}")`
 
-   val aprox2 = integracion(ec2, 0, 2)
-  println(s"El resultado de la integración es: ${integracion(ec2, 3, 5)} " +
-    s"y su margen de error es ${margenError(8.0, aprox2)}")
+   `val aprox2 = integracion(ec2, 0, 2)`
+  `println(s"El resultado de la integración es: ${integracion(ec2, 3, 5)} " +`
+    `s"y su margen de error es ${margenError(8.0, aprox2)}")`
 
-   val aprox3 = integracion(ec3, -1, 1)
-  println(s"El resultado de la integración es: ${integracion(ec3, 3, 5)} " +
-    s"y su margen de error es ${margenError(3.333, aprox3)}")
+   `val aprox3 = integracion(ec3, -1, 1)`
+  `println(s"El resultado de la integración es: ${integracion(ec3, 3, 5)} " +`
+    `s"y su margen de error es ${margenError(3.333, aprox3)}")`
 
-   val aprox4 = integracion(ec4, 1, 2)
-  println(s"El resultado de la integración es: ${integracion(ec4, 3, 5)} " +
-    s"y su margen de error es ${margenError(1.0986, aprox4)}")
+   `val aprox4 = integracion(ec4, 1, 2)`
+  `println(s"El resultado de la integración es: ${integracion(ec4, 3, 5)} " +`
+    `s"y su margen de error es ${margenError(1.0986, aprox4)}")`
 
-   val aprox5 = integracion(ec5, 0, 1)
-  println(s"El resultado de la integración es: ${integracion(ec5, 3, 5)} " +
-    s"y su margen de error es ${margenError(1.718228, aprox5)}")
+   `val aprox5 = integracion(ec5, 0, 1)`
+  `println(s"El resultado de la integración es: ${integracion(ec5, 3, 5)} " +`
+    `s"y su margen de error es ${margenError(1.718228, aprox5)}")`
 
-   val aprox6 = integracion(ec6, 2, 3)
-  println(s"El resultado de la integración es: ${integracion(ec6, 3, 5)} " +
-    s"y su margen de error es ${margenError(0.822842, aprox6)}")
+   `val aprox6 = integracion(ec6, 2, 3)`
+  `println(s"El resultado de la integración es: ${integracion(ec6, 3, 5)} " +`
+    `s"y su margen de error es ${margenError(0.822842, aprox6)}")`
 
-   val aprox7 = integracion(ec7, 0, 1)
-  println(s"El resultado de la integración es: ${integracion(ec7, 3, 5)} " +
-    s"Margen de error es ${margenError(0.785398, aprox7)}")
+   `val aprox7 = integracion(ec7, 0, 1)`
+  `println(s"El resultado de la integración es: ${integracion(ec7, 3, 5)} " +`
+    `s"Margen de error es ${margenError(0.785398, aprox7)}")`
 
 
 

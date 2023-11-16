@@ -26,3 +26,10 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 * a y b son los límites de integración.
 * valX calcula el punto medio del intervalo.
 * aprox es la aproximación de la integral utilizando la fórmula de Simpson 1/3.
+
+## Margen de Error
+```scala
+  def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+```scala
+
+Define una función llamada margenError que toma dos parámetros de tipo Double: valorEsperado y valorObtenido. Su objetivo es calcular el margen de error entre dos valores.

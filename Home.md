@@ -30,6 +30,8 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 ## Margen de Error
 ```scala
   def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-```scala
 
-Define una función llamada margenError que toma dos parámetros de tipo Double: valorEsperado y valorObtenido. Su objetivo es calcular el margen de error entre dos valores.
+```
+
+
+### Define una función llamada margenError que toma dos parámetros de tipo Double: valorEsperado y valorObtenido. Su objetivo es calcular el margen de error entre dos valores.

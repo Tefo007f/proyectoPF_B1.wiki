@@ -37,4 +37,4 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 ### Define una función llamada margenError que toma dos parámetros de tipo Double: 
 * valorEsperado
 * valorObtenido. 
-Su objetivo es calcular el margen de error entre dos valores.
+### Su objetivo es calcular el margen de error entre dos valores.

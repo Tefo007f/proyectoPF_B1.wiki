@@ -76,3 +76,39 @@ La función `ec5` calcula `e^x`, usando la función exponencial con base `e` y e
 `ec7` calcula `1 / (1 + x^2)`, realizando la suma en el denominador y luego dividiendo 1 por el resultado.
 
 Estas funciones toman un número `x` de tipo `Double` como entrada y realizan cálculos matemáticos diferentes para devolver un valor de tipo `Double` como resultado.
+
+
+## Ejecución y presentación de las aproximaciones 
+El siguiente bloque de código  demuestra el cálculo de aproximaciones numéricas de integrales definidas para las diversas funciones matemáticas, seguido por la presentación en la consola de los resultados obtenidos y sus correspondientes márgenes de error.
+
+```scala
+// Ejemplo de uso para la función de aproximación de 3 & 5
+  val aprox1 = integracion(ec1, 3, 5)
+  println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +
+    s"y su margen de error es ${margenError(7.33, aprox1)}")
+
+   val aprox2 = integracion(ec2, 0, 2)
+  println(s"El resultado de la integración es: ${integracion(ec2, 3, 5)} " +
+    s"y su margen de error es ${margenError(8.0, aprox2)}")
+
+   val aprox3 = integracion(ec3, -1, 1)
+  println(s"El resultado de la integración es: ${integracion(ec3, 3, 5)} " +
+    s"y su margen de error es ${margenError(3.333, aprox3)}")
+
+   val aprox4 = integracion(ec4, 1, 2)
+  println(s"El resultado de la integración es: ${integracion(ec4, 3, 5)} " +
+    s"y su margen de error es ${margenError(1.0986, aprox4)}")
+
+   val aprox5 = integracion(ec5, 0, 1)
+  println(s"El resultado de la integración es: ${integracion(ec5, 3, 5)} " +
+    s"y su margen de error es ${margenError(1.718228, aprox5)}")
+
+   val aprox6 = integracion(ec6, 2, 3)
+  println(s"El resultado de la integración es: ${integracion(ec6, 3, 5)} " +
+    s"y su margen de error es ${margenError(0.822842, aprox6)}")
+
+   val aprox7 = integracion(ec7, 0, 1)
+  println(s"El resultado de la integración es: ${integracion(ec7, 3, 5)} " +
+    s"Margen de error es ${margenError(0.785398, aprox7)}")
+
+```

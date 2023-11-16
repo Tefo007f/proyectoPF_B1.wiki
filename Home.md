@@ -18,8 +18,6 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
     aprox
 }
 
-```markdown
-
 
 
 ## Puntos clave:

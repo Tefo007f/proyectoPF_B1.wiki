@@ -43,7 +43,8 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 ### Cada una de estas funciones toma un argumento x de tipo Double y realiza operaciones matemáticas en él para devolver un valor de tipo Double. ¡Por supuesto! Vamos a revisar cada función detalladamente:
 
 1. **`def ec1(x: Double): Double = { -Math.pow(x, 2) + 8 * x - 12 }`**
-La función `ec1` toma un número `x` y calcula `-x^2 + 8x - 12`, utilizando la potencia (`Math.pow`) para elevar `x` al cuadrado y luego realiza operaciones de multiplicación y resta.
+La función `ec1` toma un número `x` y calcula `-x^2 + 8x - 12`, utilizando la potencia (`Math.pow`) para elevar `x` al cuadrado y luego realiza
+operaciones de multiplicación y resta.
 
 2. **`def ec2(x: Double): Double = { 3 * Math.pow(x, 2) }`**
 `ec2` calcula `3x^2`, utilizando la potencia para elevar `x` al cuadrado y multiplicándolo por 3.

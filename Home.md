@@ -116,8 +116,7 @@ El siguiente bloque de código  demuestra el cálculo de aproximaciones numéric
 Para cada función ec1, ec2, ..., ec7, se está realizando lo siguiente:
 
 * Se calcula la aproximación numérica de la integral definida de la función en un rango dado utilizando la función integracion. Se imprime en la consola el resultado de la aproximación de la integral y su margen de error utilizando la función margenError. Por ejemplo, para ec1: `val aprox1 = integracion(ec1, 3, 5)`
-* `println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +`
-*   `s"y su margen de error es ${margenError(7.33, aprox1)}")`
+`println(s"El resultado de la integración es: ${integracion(ec1, 3, 5)} " +`  `s"y su margen de error es ${margenError(7.33, aprox1)}")`
 
 * aprox1 calcula la aproximación numérica de la integral definida de ec1 en el intervalo de 3 a 5. 
 * Luego, se imprime el resultado de la aproximación de la integral junto con el margen de error entre el valor esperado (7.33) y el valor obtenido (aprox1).

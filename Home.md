@@ -40,6 +40,17 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 ### Su objetivo es calcular el margen de error entre dos valores.
 
 **## Ecuaciones a operar.**
+
+```scala
+    def ec1(x: Double): Double = { -Math.pow(x, 2) + 8 * x - 12 }
+    def ec2(x: Double): Double = { 3 * Math.pow(x, 2) }
+    def ec3(x: Double): Double = { x + 2 * Math.pow(x, 2) - Math.pow(x, 3) + 5 * Math.pow(x, 4) }
+    def ec4(x: Double): Double = { ((2*x)+1)/((x*x)+x)} 
+    def ec5(x: Double): Double = { Math.pow(Math.E, x)}
+    def ec6(x: Double): Double = { 1 / Math.sqrt(x - 1)}
+    def ec7(x: Double): Double = {1 /(1+Math.pow(x, 2)) }
+```
+
 ### Cada una de estas funciones toma un argumento x de tipo Double y realiza operaciones matemáticas en él:
 
 1. **`def ec1(x: Double): Double = { -Math.pow(x, 2) + 8 * x - 12 }`**
